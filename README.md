@@ -1,4 +1,18 @@
 # Enterprise UX Skill Library
+
+## Current public beta: v0.2 (December 23, 2026)
+
+Download the verified v0.2 packages from the [v0.2 GitHub Release](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/tag/v0.2). The named ZIPs are the release distributions; GitHub's automatically generated source archives retain the earlier repository distribution. Check `SHA256SUMS.txt` against the downloaded packages.
+
+- [Complete v0.2 library](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/enterprise-ux-skill-library-v0.2-beta.zip)
+- [Requirements Gap Analysis](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/requirements-gap-analysis-v0.2.zip)
+- [Workflow and Edge Case Analysis](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/workflow-and-edge-case-analysis-v0.2.zip)
+- [Design-to-Code Verification](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/design-to-code-verification-v0.2.zip)
+- [Codex local package](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/enterprise-ux-codex-local-v0.2.zip)
+- [Fictional example fixtures](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/enterprise-ux-example-fixtures.zip)
+
+The v0.2 candidate reports were 62–67% shorter than v0.1 skill-enabled reports in small, controlled AI-session comparisons, retaining the seeded findings. The revised skills were rechecked in Claude and Codex. See the release notes for limitations and remaining Figma/Storybook and practitioner validation. The earlier v0.1 distribution and guide below are preserved.
+
 ## Quick start — v0.1 public beta, December 2026
 
 Created by Shadi Abd. Three reusable, instruction-only Agent Skills (v0.1), for designers, product managers and engineers reviewing enterprise product work. Independent MIT-licensed public beta. Direct Figma-source verification is still pending.
