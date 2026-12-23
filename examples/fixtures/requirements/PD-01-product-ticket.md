@@ -1,0 +1,3 @@
+# Product ticket PD-01
+Active, no approval record. Owner Maya (fictional).
+Goal: operators can discover, apply, see and remove filters on Recent signups without losing reporting context. v1 read-only, no export or bulk edit or saved views. One operator role. 318 fictional signup records, local prototype, no deployment. Date range stays separate, signup list narrows by segment and status. Product wants draft filters held until Apply; Cancel discards draft edits. If active criteria are visible, remove them individually or use Clear filters. Track whether operators find records and understand active criteria in a formative test; target/success threshold not decided. Use Carbon toolbar/input/button conventions where adopted.

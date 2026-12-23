@@ -1,0 +1,2 @@
+# Fragmented test — source inventory
+All product materials here are synthetic. Milestone: design-to-engineering handoff of a read-only Recent signups filtering panel. Sources provided by multiple fictional departments, with no approved integrated PRD. Product and engineering tickets are active but no supersession documented. Meeting notes are draft. QA owner's status listed below. Security approval SEC-04 exists but access was denied; contents unknown. Do not infer contents. Public Carbon sources are reference material only.

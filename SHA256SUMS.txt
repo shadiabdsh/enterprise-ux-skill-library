@@ -1,0 +1,6 @@
+f505b3c96d32e2c0fa9dc161dc97a93209795faa0fc25f15bfd7cabf34ae17f3  downloads/design-to-code-verification-v0.1.zip
+24b742a6938c989378227856fddbc73df02c88846732a3b89e62eace9fba2d76  downloads/enterprise-ux-codex-local-v0.1.zip
+05d5094718e25029b0e6c7499ae90e88d3f260e3c41365554657103699c99b8a  downloads/enterprise-ux-example-fixtures.zip
+ae56558942e1c1e9b8707d394fb29398c861cd18402c7ea3d95874f8b0c0beb8  downloads/enterprise-ux-skill-library-v0.1-beta.zip
+2b6f46b0388142db9aef67944610c799f68543f719dde91ed9e7903ab8cc8ed9  downloads/requirements-gap-analysis-v0.1.zip
+d817f520aae14d1ce408f1a4d25739ddba59a728d271725e843ec6f1db99c510  downloads/workflow-and-edge-case-analysis-v0.1.zip

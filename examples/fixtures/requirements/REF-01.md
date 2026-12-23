@@ -1,0 +1,3 @@
+# Public design reference
+Historical proposal (not current mandatory functionality or product approval): IBM Carbon public GitHub issue #5161, opened 2020-01-23 and now closed, https://github.com/carbon-design-system/carbon/issues/5161. It discussed discoverable table filtering, applied criteria, removal, responsive layouts, and both immediate and explicitly applied filtering alternatives.
+Current component guidance: https://www.carbondesignsystem.com/building-blocks/core/components/data-table/guidelines and https://www.carbondesignsystem.com/building-blocks/core/components/data-table/accessibility . These are design-system references; PRD-01 decides the product-specific behavior.

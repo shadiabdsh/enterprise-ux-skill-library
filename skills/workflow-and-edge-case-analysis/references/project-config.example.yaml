@@ -1,0 +1,27 @@
+project: "Example enterprise feature"
+milestone: "Design-to-engineering handoff"
+sources:
+  - id: REQ-01
+    type: requirements-or-decision-log
+    location: "replace with authorized file path or URL"
+    authority: unknown
+  - id: FLOW-01
+    type: workflow-or-design
+    location: "optional authorized path or URL"
+    authority: unknown
+  - id: ENG-01
+    type: technical-constraints
+    location: "optional authorized path or URL"
+    authority: unknown
+  - id: DS-01
+    type: design-system
+    location: "optional authorized library or docs URL"
+    authority: reference
+scope:
+  actor_roles: []
+  goals: []
+  excluded_behaviors: []
+  supported_platforms: []
+  accessibility_or_policy_requirements: []
+decision_owners: {}
+mode: review-only

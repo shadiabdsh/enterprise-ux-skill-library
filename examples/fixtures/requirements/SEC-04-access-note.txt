@@ -1,0 +1,1 @@
+Security review SEC-04 exists, but the provided link is inaccessible to this test agent. Scope note from Maya: a local fictional dataset, no real accounts or deployment. Whether any test telemetry, analytics, sensitive search content, or future identifiers may be captured is awaiting privacy/security confirmation. Do not treat the inaccessible review as approval.

@@ -1,0 +1,7 @@
+id,scenario,expected,owner,status
+QA-01,Initial table,318 local records,Ren,defined
+QA-02,Filter by Startups,139 records when selection takes effect,Ren,defined
+QA-03,Clear filters with search active,Search segment and status reset date range retained page 1,Ren,defined
+QA-04,No matching records,Zero records and explanatory state with reset action,Ren,defined
+QA-05,Data bundle load failure,TODO recovery and effect on surviving dashboard panels,Ren,open
+QA-06,Keyboard and theme checks,TODO acceptance details and coverage,Ren,open

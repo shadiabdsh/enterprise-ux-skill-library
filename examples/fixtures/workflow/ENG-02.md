@@ -1,0 +1,5 @@
+# Synthetic verified constraints, engineering test harness results (assumed true only in this fixture)
+C1: embedded host supports a modal Carbon panel on phones, but does not expose background chart interaction when modal is open. Desktop supports the nonmodal side panel. The host can store drafts only in memory while the page is open; refresh clears memory. Local persistence is disabled by policy, and there is no backend. It is not permitted to bypass these limitations.
+C2: host permits ordinary semantic status text and keyboard focus APIs that the app controls. Host has blocked the live announcement API used by the preferred toast; a different accessible inline status implementation may be possible, but screen-reader behavior has not been tested.
+C3: the current integration is read-only and no authorized export, write, storage or telemetry connector exists. A privileged host configuration could add capabilities, but no permission was granted.
+C4: report that 200ms is achievable is a proposed benchmark, not measured. Local dataset and both themes are usable, but no mobile accessibility test has been executed.

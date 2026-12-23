@@ -1,0 +1,15 @@
+project: example-enterprise-feature
+milestone: design-handoff
+scope: "<feature, product, actor or workflow>"
+sources:
+  - id: BRIEF-01
+    location: "<authorized file, ticket, document or description>"
+    role: "approved requirements / draft / discussion / design guidance"
+    revision: "<optional verified version>"
+  - id: OPTIONAL-02
+    location: "<additional authorized source if available>"
+    role: "supporting evidence"
+source_authority: "Use explicit human approvals and supersession; ask when conflicts remain."
+approval:
+  requirement_changes_require_explicit_human_approval: true
+  edit_sources_by_default: false
