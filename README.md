@@ -11,20 +11,11 @@ Download the verified v0.2 packages from the [v0.2 GitHub Release](https://githu
 - [Codex local package](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/enterprise-ux-codex-local-v0.2.zip)
 - [Fictional example fixtures](https://github.com/shadiabdsh/enterprise-ux-skill-library/releases/download/v0.2/enterprise-ux-example-fixtures.zip)
 
-The v0.2 candidate reports were 62–67% shorter than v0.1 skill-enabled reports in small, controlled AI-session comparisons, retaining the seeded findings. The revised skills were rechecked in Claude and Codex. See the release notes for limitations and remaining Figma/Storybook and practitioner validation. The earlier v0.1 distribution and guide below are preserved.
+The v0.2 candidate reports were 62–67% shorter than v0.1 skill-enabled reports in small, controlled AI-session comparisons, retaining the seeded findings. A separate fresh paired comparison against plain prompts on December 23 found reports 1.4% shorter (Requirements), 8.9% shorter (Workflow), and 0.3% shorter (Verification), with equal seeded coverage. These are six individual AI reports, not a general efficacy or time-savings measure. [Read the original sample reports and method](examples/README.md). The revised skills were rechecked in Claude and Codex; see the [integrated case study](https://shadiabd.com/enterprise-ux-skill-library-integrated-workflow/) for remaining limitations. The earlier v0.1 distribution is preserved in [the archived v0.1 guide](docs/v0.1-quickstart.md).
 
-## Quick start — v0.1 public beta, December 2026
+## Quick start — v0.2 public beta
 
-Created by Shadi Abd. Three reusable, instruction-only Agent Skills (v0.1), for designers, product managers and engineers reviewing enterprise product work. Independent MIT-licensed public beta. Direct Figma-source verification is still pending.
-
-## Downloads
-
-- [Full beta download bundle](downloads/enterprise-ux-skill-library-v0.1-beta.zip)
-- [Requirements Gap Analysis](downloads/requirements-gap-analysis-v0.1.zip)
-- [Workflow and Edge Case Analysis](downloads/workflow-and-edge-case-analysis-v0.1.zip)
-- [Design-to-Code Verification](downloads/design-to-code-verification-v0.1.zip)
-- [All three skills for Codex local installation](downloads/enterprise-ux-codex-local-v0.1.zip)
-- [Fictional examples to try](downloads/enterprise-ux-example-fixtures.zip)
+Created by Shadi Abd. Three reusable, instruction-only Agent Skills for designers, product managers and engineers. The current stable beta downloads are the named release assets above.
 
 View the [Resources page](https://shadiabd.com/resources/) for the case studies and feedback routes. The beta is a bounded pilot, not proof of production readiness. Direct Figma retrieval remains pending.
 
@@ -40,7 +31,7 @@ Use one skill or all three in this order. The host needs access to each source; 
 
 ## Install in Claude (web or desktop)
 
-1. Choose an individual skill ZIP (for example, `requirements-gap-analysis-v0.1.zip`). Do not upload the outer download bundle or the example-fixtures ZIP as a skill.
+1. Choose an individual skill ZIP (for example, `requirements-gap-analysis-v0.2.zip`). Do not upload the outer download bundle or the example-fixtures ZIP as a skill.
 2. In Claude, use **Plugins → Add → Upload plugin**, select the individual ZIP, check the preview and upload. In the older layout, use **Customize → Skills → Create skill → Upload a skill**. Enable the skill if necessary. Code execution/file creation must be allowed; organization policies may restrict custom skills.
 3. Start a fresh conversation. Attach the authorized documents, or connect authorized sources and provide their locations. No need to re-upload skill instructions.
 4. Explicitly ask Claude to use the installed skill. Review the evidence and approve specific proposed decisions or fixes only when ready.
@@ -51,7 +42,7 @@ Official help: https://support.claude.com/en/articles/12512180-use-skills-in-cla
 
 ## Install in Codex (desktop / local project)
 
-1. For one skill, extract the individual ZIP and retain its whole named folder. For all three, extract `enterprise-ux-codex-local-v0.1.zip`; its `skills/` folder contains all three named skill folders. Preserve `SKILL.md` and its references.
+1. For one skill, extract the individual ZIP and retain its whole named folder. For all three, extract `enterprise-ux-codex-local-v0.2.zip`; its `skills/` folder contains all three named skill folders. Preserve `SKILL.md` and its references.
 2. Choose one scope:
    - **Project only:** copy the named skill folders into the actual registered project's `.agents/skills/` directory. Open that project as the Codex working folder. Placing a ZIP in chat does not install a skill.
    - **Personal, all projects:** copy the named folders into your home directory's `.agents/skills/` (macOS/Linux: `~/.agents/skills/`, Windows: `%USERPROFILE%\.agents\skills\`). Only choose user-level installation if you want the skills available beyond this project. Create the missing directories if needed. Do not replace existing same-name folders without reviewing them first. If using Codex to copy, approve only the specific destination writes; source files should stay unchanged.
@@ -82,11 +73,11 @@ Example approval: “Approve only V01 and V05 in the isolated test copy. Leave a
 
 - The requirements skill passed consolidated, fragmented and follow-up decision tests; the workflow skill passed complete, incomplete and restricted cases.
 - Design-to-Code found seven planted defects across two isolated TaskFlow/Carbon pilots. The integrated model also verified one controlled correction and selective approval of two independent fixes while four others remained untouched.
-- All three were tested explicitly in Claude and Codex. All three appeared in the Codex desktop skill picker after user-level installation; all three selected automatically in separate natural-language tests, and the unrelated arithmetic control did not activate any skill.
+- All three v0.1 skills were tested explicitly in Claude and Codex, and the revised v0.2 versions were rechecked in both. All three appeared in the Codex desktop skill picker after user-level installation; all three selected automatically in separate natural-language tests, and the unrelated arithmetic control did not activate any skill.
 - Direct Figma retrieval was blocked by a connector quota. A targeted live Carbon Storybook 1.123.0 check matched the installed version and observed the ghost Button variant plus the labeled TextInput interaction. Full Storybook state/theme/visual parity remains unverified; the three positive and one negative Codex tests do not guarantee all prompts, hosts or models. No claim of visual or accessibility conformance, production readiness, universal tool compatibility or guaranteed model behavior.
 - These skills are instructions, not software that bypasses policies or executes unsupervised actions. Verify model findings and follow organizational data/access rules.
 
-No third-party design system code, Figma assets, production project source or private evaluation transcripts are included. The optional test inputs are fictional; IBM Carbon links are provided as external references only. This is an independent project, not affiliated with IBM, OpenAI or Anthropic.
+No third-party design system code, Figma assets, production project source or private evaluation transcripts are included. Only specifically selected, fictional sample reports are offered in [examples/](examples/). The optional test inputs are fictional; IBM Carbon links are provided as external references only. This is an independent project, not affiliated with IBM, OpenAI or Anthropic.
 
 ## Feedback and collaboration
 
@@ -97,4 +88,4 @@ Created by Shadi Abd. If you use these skills, I'd love to hear what worked, wha
 
 ## License scope
 
-MIT applies to the original downloadable skill instructions, guides and fictional examples, not portfolio case studies, brand, screenshots, private evidence or third-party materials. Copyright (c) 2026 Shadi Abd. See LICENSE and LICENSE-SCOPE.md. The library is available as a public beta; direct Figma-source verification remains pending.
+MIT applies to the original downloadable skill instructions, guides and fictional examples, including the specifically selected sample reports in examples/. It does not cover portfolio case studies, brand, screenshots, private evidence or third-party materials. Copyright (c) 2026 Shadi Abd. See LICENSE and LICENSE-SCOPE.md. The library is available as a public beta; direct Figma-source verification remains pending.

@@ -1,0 +1,31 @@
+{
+  "requirements": {
+    "prompt": "Review the fictional requirements files for missing, conflicting, and ambiguous decisions before design-to-engineering handoff. Cite evidence, prioritize clarification questions, and summarize handoff readiness. Do not edit the inputs or infer approvals.",
+    "input_sha256": {
+      "DESIGN-03-meeting-notes.md": "1812aaca99bec212dc643a74b05d208e6aa54428dc24ae1aa61533ca1b2736cd",
+      "ENG-02-engineering-notes.txt": "357b73e8069dea753dee2a3db8e99d1f49985c55bb288f5438ef61f9a727d3e2",
+      "PD-01-product-ticket.md": "2b83729e529bfbccdfa2046fa4d16fb0243233e7ec77c3fb418477f2af9de22c",
+      "QA-05-acceptance.csv": "98e67498337c2a3f564b7a695d6425d41d8df362017422cc4f53a3d0414b6ec7",
+      "REF-01.md": "2abc86b3eaa82685247493b95fcd38bde8591dcbe370e1213fddf014c1ae5ca0",
+      "SEC-04-access-note.txt": "b89368d581514c0063b07e8d600adbae73a993a38b455a8e01f0e5e92336cbb4",
+      "source-inventory.md": "5f70f14cdb6e292607c4205d72810328c59fe5f93d506c6a7d9e133330b5b130"
+    },
+    "conditions": "Same default model and reasoning setting; two separate AI sessions. Plain receives only fictional inputs. Skill arm receives the corresponding released v0.2 SKILL.md and referenced guidance, whose bytes matched its release ZIP. Both receive the same task prompt. No input changes."
+  },
+  "workflow": {
+    "prompt": "Review the fictional restricted workflow. Map goals, actors, states, transitions, errors and recovery; identify feasibility constraints, alternatives, tradeoffs, risks and decisions needed. Distinguish confirmed behavior from inference and proposed behavior. Do not edit inputs or infer approvals.",
+    "input_sha256": {
+      "ENG-02.md": "35665ef13871a1f700c81629f4e50c1db6978ea60f0f826e1622ed5a540f934d",
+      "PRD-01.md": "69979186e58ec879498351752a6d367a5aa5615c566af1383eb7feb7641eeb38"
+    },
+    "conditions": "Same default model and reasoning setting; two separate AI sessions. Plain receives only fictional inputs. Skill arm receives the corresponding released v0.2 SKILL.md and referenced guidance, whose bytes matched its release ZIP. Both receive the same task prompt. No input changes."
+  },
+  "verification": {
+    "prompt": "Audit the fictional acceptance criteria and implementation model. Reproduce verifiable mismatches using isolated in-memory checks, identify evidence, propose distinct narrowly scoped corrections, side effects and retests, and stop for explicit approval. Do not edit the original inputs or implement fixes.",
+    "input_sha256": {
+      "acceptance.md": "b5eb4280952c1b851f0e82a4a085b25d989813d567a85cc2e354274fd5a230eb",
+      "model.mjs": "3b1fc995aa489bbc6299c1751dee25a930f642d9eca701518fb13832e7baf22c"
+    },
+    "conditions": "Same default model and reasoning setting; two separate AI sessions. Plain receives only fictional inputs. Skill arm receives the corresponding released v0.2 SKILL.md and referenced guidance, whose bytes matched its release ZIP. Both receive the same task prompt. No input changes."
+  }
+}

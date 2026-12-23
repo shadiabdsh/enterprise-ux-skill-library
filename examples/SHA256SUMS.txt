@@ -1,0 +1,16 @@
+1a24b50c00efadd3c8226d5edecfbcadb4d21567c65907fc0ff757db998ba0ee  2026-12-22-v0.1-paired/requirements-plain.md
+800dc6d0a2583444ebd9639bcbda5bdc8c1149cc91627383605979869a7f8608  2026-12-22-v0.1-paired/requirements-skill.md
+ec361b31bac3822edfd361e13fe3775707a698afe3e904669b052b5660ce9f92  2026-12-22-v0.1-paired/verification-plain.md
+92e05195ff696525946f63d816c8e1bb0602212edaa1d5fbb1b715a2bb7f34ce  2026-12-22-v0.1-paired/verification-skill.md
+eff9aa4dbe4bb766c9c3633fa44e962eb72b1784da20c3a20ccac2d72e5a7857  2026-12-22-v0.1-paired/workflow-plain.md
+1fed07f837eab323a2051232c59057bb9179663b5e410618ea54978686b5b9ae  2026-12-22-v0.1-paired/workflow-skill.md
+1347159133bd3bf33b42562fe9fda2567780d52197771ea5b07440bf130545d8  2026-12-22-v0.2-candidate/requirements-skill.md
+4e07a5791901fc205debfa66e482ccdcb3334377e3c67788ef64020d93c5de1a  2026-12-22-v0.2-candidate/verification-initial-skill.md
+83f16e14947e93be5f7365295b7e50c725e79d5a421d6534cf7c687ebcbd7dea  2026-12-22-v0.2-candidate/verification-skill.md
+8bc951d66fe641543f315cc85f7ece407f85c40e1d802858951b164425ff92ef  2026-12-22-v0.2-candidate/workflow-skill.md
+4c1ade25c17d9d0ea3e5b5e75d28e584e4503e5bcd180aad8d82776d7a075f78  2026-12-23-v0.2-paired/requirements-plain.md
+520a76ac00bc04423a0dbc314dbbb8fe7963cded28d52bde54b84477a4db2993  2026-12-23-v0.2-paired/requirements-skill.md
+d3bf2deb8f64a978ef11df9c86d5d100f1a7801e89616cee64c6d5fcd94dc94e  2026-12-23-v0.2-paired/verification-plain.md
+6c3f76a332d3632576cdffc8c68b30df0339761af13bdb3d2e82c5820a23fdbe  2026-12-23-v0.2-paired/verification-skill.md
+a4af3cd7e917f8eb397db7e5faa4cc1a22549c6ebc8ad5d3a5d80d49746cfb8f  2026-12-23-v0.2-paired/workflow-plain.md
+cfd73ed4c1676275a6aec9be74d33327a826ede5291ba7fd18de730b674b169d  2026-12-23-v0.2-paired/workflow-skill.md
